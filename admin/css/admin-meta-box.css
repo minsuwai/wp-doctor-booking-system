@@ -1,0 +1,49 @@
+/* Tabs nav */
+.dbs-tabs-nav {
+  list-style: none;
+  margin: 0 0 10px 0;
+  padding: 0;
+  display: flex;
+  border-bottom: 1px solid #ccc;
+}
+
+.dbs-tabs-nav li {
+  padding: 8px 15px;
+  cursor: pointer;
+  background: #f7f7f7;
+  border: 1px solid #ccc;
+  border-bottom: none;
+  margin-right: 3px;
+  border-radius: 4px 4px 0 0;
+}
+
+.dbs-tabs-nav li.active {
+  background: #fff;
+  font-weight: bold;
+}
+
+/* Tabs content */
+.dbs-tab {
+  display: none;
+  padding: 10px 0;
+}
+
+.dbs-tab.active {
+  display: block;
+}
+
+.dbs-columns {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.dbs-column {
+  flex: 1 1 45%; /* Two columns, responsive */
+  min-width: 250px;
+}
+
+/* Optional: spacing for inputs inside columns */
+.dbs-column p {
+  margin-bottom: 15px;
+}
